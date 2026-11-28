@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tes Kepribadian · The Personality Archive</title>
+  <meta name="description" content="Jawab 64 pernyataan tentang kebiasaan dan preferensi Anda untuk menemukan varian kepribadian Anda di antara 64 tipe. Gratis, tanpa pendaftaran, dihitung di perangkat Anda.">
+  <meta name="theme-color" content="#E9DDC5">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Personality Archive">
+  <meta property="og:title" content="Tes Kepribadian · The Personality Archive">
+  <meta property="og:description" content="64 pernyataan, dua belas menit yang tenang, dan satu berkas tentang diri Anda.">
+  <meta property="og:image" content="/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+  <link rel="stylesheet" href="assets/styles.css?v=2">
+  <script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body data-page="test">
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main" class="test wrap">
+    <div class="test__shell">
+      <!-- Pembuka -->
+      <section id="test-intro" class="test-intro" aria-labelledby="intro-title">
+        <p class="kicker">Formulir No. 64 &middot; Lembar Pertanyaan</p>
+        <h1 id="intro-title">Sebelum Anda <em>membuka berkas.</em></h1>
+        <p class="lead">Anda akan membaca 64 pernyataan pendek tentang cara Anda bergaul, berpikir, memutuskan, menata hari, menanggapi tekanan, dan bekerja bersama orang lain. Tidak ada jawaban yang benar atau salah, hanya jawaban yang paling mirip dengan diri Anda.</p>
+        <ol class="rules">
+          <li>Jawablah berdasarkan kebiasaan alami Anda, bukan bagaimana Anda ingin terlihat.</li>
+          <li>Jangan terlalu lama menimbang; kesan pertama biasanya paling jujur.</li>
+          <li>Gunakan pilihan &ldquo;Netral&rdquo; secukupnya, hanya bila Anda benar-benar berada di tengah.</li>
+          <li>Anda bisa kembali dan mengubah jawaban kapan saja sebelum melihat hasil.</li>
+          <li>Jawaban disimpan sementara di tab ini dan dihapus setelah hasil dihitung.</li>
+        </ol>
+        <div class="test-intro__actions" id="intro-actions">
+          <button class="btn btn--primary" type="button" id="btn-start">Mulai Tes</button>
+        </div>
+        <p class="resume-note" id="resume-note" hidden></p>
+      </section>
+
+      <!-- Lembar pertanyaan -->
+      <section id="test-run" aria-label="Pertanyaan tes" hidden>
+        <div class="progress">
+          <span class="progress__label">Folio <b id="p-current">1</b> / <span id="p-total">64</span></span>
+          <div class="progress__track" role="progressbar" aria-label="Kemajuan tes" aria-valuemin="0" aria-valuemax="64" aria-valuenow="0" id="p-bar">
+            <div class="progress__ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="progress__fill" id="p-fill"></div>
+          </div>
+          <span class="progress__label" id="p-pct">0%</span>
+        </div>
+
+        <div class="question" id="question">
+          <span class="question__no" id="q-no" aria-hidden="true">No. I</span>
+          <h2 class="question__text" id="q-text" tabindex="-1"></h2>
+          <fieldset class="scale">
+            <legend class="sr-only">Seberapa setuju Anda dengan pernyataan ini?</legend>
+            <div class="scale__ends" aria-hidden="true"><span>Tidak setuju</span><span>Setuju</span></div>
+            <div class="scale__options" id="scale-options"></div>
+          </fieldset>
+        </div>
+
+        <nav class="test-nav" aria-label="Navigasi pertanyaan">
+          <button class="btn btn--ghost" type="button" id="btn-prev">&larr; Sebelumnya</button>
+          <button class="btn" type="button" id="btn-next">Berikutnya &rarr;</button>
+        </nav>
+        <p class="test-hint">Tekan 1&ndash;5 untuk memilih &middot; &larr; &rarr; untuk berpindah pertanyaan</p>
+      </section>
+
+      <!-- Menyusun hasil -->
+      <section id="test-done" class="compiling" hidden aria-live="assertive">
+        <div class="compiling__orn" aria-hidden="true"></div>
+        <p>Menyusun berkas Anda&hellip;</p>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="assets/core.js?v=2" defer></script>
+  <script src="assets/questions.js?v=2" defer></script>
+  <script src="assets/test.js?v=2" defer></script>
+</body>
+</html>
